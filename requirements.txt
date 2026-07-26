@@ -1,0 +1,7 @@
+google-api-python-client>=2.170.0
+google-auth-oauthlib>=1.2.2
+langchain>=1.0.0
+langgraph>=1.0.0
+langsmith>=0.3.45
+python-dotenv>=1.0.1
+streamlit>=1.36.0
